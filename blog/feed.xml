@@ -4,7 +4,7 @@
   <id>https://gregstengel.com/blog/</id>
   <title>Greg Stengel</title>
   <subtitle>Cloud infrastructure, homelab experiments, and AI assistants. Notes from building, breaking, and fixing all the things.</subtitle>
-  <updated>2026-12-11T16:24:18-05:00</updated>
+  <updated>2026-12-11T16:36:15-05:00</updated>
   <author>
     <name>Greg Stengel</name>
     <uri>https://gregstengel.com/blog/</uri>
@@ -124,23 +124,23 @@
 
   
   <entry>
-    <title>Big Bang Smugglers Community Edition Is Out</title>
-    <link href="https://gregstengel.com/blog/posts/big-bang-smugglers-community-edition/" rel="alternate" type="text/html" title="Big Bang Smugglers Community Edition Is Out" />
-    <published>2026-12-03T14:34:01-05:00</published>
+    <title>Auditing My ASUS AiMesh Network With AI (and Building a GeoIP Attack Dashboard)</title>
+    <link href="https://gregstengel.com/blog/posts/optimizing-asus-aimesh-and-geoip-observability-with-ai/" rel="alternate" type="text/html" title="Auditing My ASUS AiMesh Network With AI (and Building a GeoIP Attack Dashboard)" />
+    <published>2026-12-06T21:30:00-05:00</published>
   
-    <updated>2026-12-03T14:34:01-05:00</updated>
+    <updated>2026-12-06T21:30:00-05:00</updated>
   
-    <id>https://gregstengel.com/blog/posts/big-bang-smugglers-community-edition/</id>
-    <content type="text/html" src="https://gregstengel.com/blog/posts/big-bang-smugglers-community-edition/" />
+    <id>https://gregstengel.com/blog/posts/optimizing-asus-aimesh-and-geoip-observability-with-ai/</id>
+    <content type="text/html" src="https://gregstengel.com/blog/posts/optimizing-asus-aimesh-and-geoip-observability-with-ai/" />
     <author>
       <name>Greg Stengel</name>
     </author>
 
   
     
-    <category term="Game Dev" />
+    <category term="Homelab" />
     
-    <category term="Big Bang Smugglers" />
+    <category term="Security" />
     
   
 
