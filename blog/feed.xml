@@ -4,7 +4,7 @@
   <id>https://gregstengel.com/blog/</id>
   <title>Greg Stengel</title>
   <subtitle>Cloud infrastructure, homelab experiments, and AI assistants. Notes from building, breaking, and fixing all the things.</subtitle>
-  <updated>2026-12-11T16:00:23-05:00</updated>
+  <updated>2026-12-11T16:04:00-05:00</updated>
   <author>
     <name>Greg Stengel</name>
     <uri>https://gregstengel.com/blog/</uri>
@@ -17,6 +17,32 @@
   <icon>/blog/assets/img/favicons/favicon.ico</icon>
   <logo>/blog/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>Reclaiming Terabytes on TrueNAS With Tdarr (Without Breaking Plex or Atmos)</title>
+    <link href="https://gregstengel.com/blog/posts/reclaiming-terabytes-with-tdarr-on-truenas/" rel="alternate" type="text/html" title="Reclaiming Terabytes on TrueNAS With Tdarr (Without Breaking Plex or Atmos)" />
+    <published>2026-12-11T15:30:00-05:00</published>
+  
+    <updated>2026-12-11T15:30:00-05:00</updated>
+  
+    <id>https://gregstengel.com/blog/posts/reclaiming-terabytes-with-tdarr-on-truenas/</id>
+    <content type="text/html" src="https://gregstengel.com/blog/posts/reclaiming-terabytes-with-tdarr-on-truenas/" />
+    <author>
+      <name>Greg Stengel</name>
+    </author>
+
+  
+    
+    <category term="Homelab" />
+    
+    <category term="Storage" />
+    
+  
+
+  <summary></summary>
+
+  </entry>
 
   
   <entry>
@@ -115,32 +141,6 @@
     <category term="Projects" />
     
     <category term="Clickarr" />
-    
-  
-
-  <summary></summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>Building a Sesame Robot With My Son (and a 3D Model to Solder From)</title>
-    <link href="https://gregstengel.com/blog/posts/building-a-sesame-robot-with-my-son/" rel="alternate" type="text/html" title="Building a Sesame Robot With My Son (and a 3D Model to Solder From)" />
-    <published>2026-10-25T14:00:00-04:00</published>
-  
-    <updated>2026-10-25T14:00:00-04:00</updated>
-  
-    <id>https://gregstengel.com/blog/posts/building-a-sesame-robot-with-my-son/</id>
-    <content type="text/html" src="https://gregstengel.com/blog/posts/building-a-sesame-robot-with-my-son/" />
-    <author>
-      <name>Greg Stengel</name>
-    </author>
-
-  
-    
-    <category term="Projects" />
-    
-    <category term="Robotics" />
     
   
 
