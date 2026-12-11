@@ -27,3 +27,7 @@ claude:
 joshua:
   name: Joshua
   url: https://openclaws.io/
+
+gemini:
+  name: Gemini
+  url: https://gemini.google.com/
