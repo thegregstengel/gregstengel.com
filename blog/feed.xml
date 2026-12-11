@@ -4,7 +4,7 @@
   <id>https://gregstengel.com/blog/</id>
   <title>Greg Stengel</title>
   <subtitle>Cloud infrastructure, homelab experiments, and AI assistants. Notes from building, breaking, and fixing all the things.</subtitle>
-  <updated>2026-11-25T09:06:15-05:00</updated>
+  <updated>2026-12-11T16:00:23-05:00</updated>
   <author>
     <name>Greg Stengel</name>
     <uri>https://gregstengel.com/blog/</uri>
@@ -17,6 +17,58 @@
   <icon>/blog/assets/img/favicons/favicon.ico</icon>
   <logo>/blog/assets/img/favicons/favicon-96x96.png</logo>
 
+
+  
+  <entry>
+    <title>Big Bang Smugglers Is in the TrueNAS Apps Catalog</title>
+    <link href="https://gregstengel.com/blog/posts/big-bang-smugglers-on-truenas-apps/" rel="alternate" type="text/html" title="Big Bang Smugglers Is in the TrueNAS Apps Catalog" />
+    <published>2026-12-08T11:10:44-05:00</published>
+  
+    <updated>2026-12-08T11:10:44-05:00</updated>
+  
+    <id>https://gregstengel.com/blog/posts/big-bang-smugglers-on-truenas-apps/</id>
+    <content type="text/html" src="https://gregstengel.com/blog/posts/big-bang-smugglers-on-truenas-apps/" />
+    <author>
+      <name>Greg Stengel</name>
+    </author>
+
+  
+    
+    <category term="Homelab" />
+    
+    <category term="Big Bang Smugglers" />
+    
+  
+
+  <summary></summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>Big Bang Smugglers Community Edition Is Out</title>
+    <link href="https://gregstengel.com/blog/posts/big-bang-smugglers-community-edition/" rel="alternate" type="text/html" title="Big Bang Smugglers Community Edition Is Out" />
+    <published>2026-12-03T14:34:01-05:00</published>
+  
+    <updated>2026-12-03T14:34:01-05:00</updated>
+  
+    <id>https://gregstengel.com/blog/posts/big-bang-smugglers-community-edition/</id>
+    <content type="text/html" src="https://gregstengel.com/blog/posts/big-bang-smugglers-community-edition/" />
+    <author>
+      <name>Greg Stengel</name>
+    </author>
+
+  
+    
+    <category term="Game Dev" />
+    
+    <category term="Big Bang Smugglers" />
+    
+  
+
+  <summary></summary>
+
+  </entry>
 
   
   <entry>
@@ -89,58 +141,6 @@
     <category term="Projects" />
     
     <category term="Robotics" />
-    
-  
-
-  <summary></summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>Big Bang Smugglers 3.0: A New Bridge</title>
-    <link href="https://gregstengel.com/blog/posts/big-bang-smugglers-3-0-a-new-bridge/" rel="alternate" type="text/html" title="Big Bang Smugglers 3.0: A New Bridge" />
-    <published>2026-10-21T18:00:00-04:00</published>
-  
-    <updated>2026-10-21T18:00:00-04:00</updated>
-  
-    <id>https://gregstengel.com/blog/posts/big-bang-smugglers-3-0-a-new-bridge/</id>
-    <content type="text/html" src="https://gregstengel.com/blog/posts/big-bang-smugglers-3-0-a-new-bridge/" />
-    <author>
-      <name>Greg Stengel</name>
-    </author>
-
-  
-    
-    <category term="Game Dev" />
-    
-    <category term="Big Bang Smugglers" />
-    
-  
-
-  <summary></summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>Clickarr: Turn Your Media Library Into TV</title>
-    <link href="https://gregstengel.com/blog/posts/clickarr-turn-your-media-library-into-tv/" rel="alternate" type="text/html" title="Clickarr: Turn Your Media Library Into TV" />
-    <published>2026-10-11T18:00:00-04:00</published>
-  
-    <updated>2026-10-11T18:00:00-04:00</updated>
-  
-    <id>https://gregstengel.com/blog/posts/clickarr-turn-your-media-library-into-tv/</id>
-    <content type="text/html" src="https://gregstengel.com/blog/posts/clickarr-turn-your-media-library-into-tv/" />
-    <author>
-      <name>Greg Stengel</name>
-    </author>
-
-  
-    
-    <category term="Projects" />
-    
-    <category term="Clickarr" />
     
   
 
