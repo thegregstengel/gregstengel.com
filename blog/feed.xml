@@ -4,7 +4,7 @@
   <id>https://gregstengel.com/blog/</id>
   <title>Greg Stengel</title>
   <subtitle>Cloud infrastructure, homelab experiments, and AI assistants. Notes from building, breaking, and fixing all the things.</subtitle>
-  <updated>2026-12-11T16:04:00-05:00</updated>
+  <updated>2026-12-11T16:23:48-05:00</updated>
   <author>
     <name>Greg Stengel</name>
     <uri>https://gregstengel.com/blog/</uri>
@@ -37,6 +37,32 @@
     <category term="Homelab" />
     
     <category term="Storage" />
+    
+  
+
+  <summary></summary>
+
+  </entry>
+
+  
+  <entry>
+    <title>Letting AI Audit My TrueNAS Box (And Fixing Everything It Caught)</title>
+    <link href="https://gregstengel.com/blog/posts/auditing-and-hardening-truenas-with-ai/" rel="alternate" type="text/html" title="Letting AI Audit My TrueNAS Box (And Fixing Everything It Caught)" />
+    <published>2026-12-09T19:30:00-05:00</published>
+  
+    <updated>2026-12-09T19:30:00-05:00</updated>
+  
+    <id>https://gregstengel.com/blog/posts/auditing-and-hardening-truenas-with-ai/</id>
+    <content type="text/html" src="https://gregstengel.com/blog/posts/auditing-and-hardening-truenas-with-ai/" />
+    <author>
+      <name>Greg Stengel</name>
+    </author>
+
+  
+    
+    <category term="Homelab" />
+    
+    <category term="Security" />
     
   
 
@@ -115,32 +141,6 @@
     <category term="Projects" />
     
     <category term="Robotics" />
-    
-  
-
-  <summary></summary>
-
-  </entry>
-
-  
-  <entry>
-    <title>Clickarr, a Month In</title>
-    <link href="https://gregstengel.com/blog/posts/clickarr-a-month-in/" rel="alternate" type="text/html" title="Clickarr, a Month In" />
-    <published>2026-11-05T18:00:00-05:00</published>
-  
-    <updated>2026-11-05T18:00:00-05:00</updated>
-  
-    <id>https://gregstengel.com/blog/posts/clickarr-a-month-in/</id>
-    <content type="text/html" src="https://gregstengel.com/blog/posts/clickarr-a-month-in/" />
-    <author>
-      <name>Greg Stengel</name>
-    </author>
-
-  
-    
-    <category term="Projects" />
-    
-    <category term="Clickarr" />
     
   
 
