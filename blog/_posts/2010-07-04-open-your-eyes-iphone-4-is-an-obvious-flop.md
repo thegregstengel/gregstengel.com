@@ -2,7 +2,7 @@
 title: "Open your eyes, iPhone 4 is an obvious flop."
 date: 2010-07-04 09:04:18 -0400
 categories: [Archive, G Machine]
-tags: [apple, crap, iphone, joke, 4, steve-jobs, junk, gmachine-archive]
+tags: [apple, crap, iphone, iphone-4, joke, steve-jobs, junk, gmachine-archive]
 authors: [stengel]
 hidden: true
 description: "When the iPhone 4 was released fans of the iPhone everywhere rejoiced! Quickly the iPhone 4 owners start complaining of yellowish tinting on their phones."
